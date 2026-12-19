@@ -1,5 +1,9 @@
 # Hi, I'm Dawid 👋
 
+[About me](#about-me) · [Goals](#where-i-want-to-grow) · [Projects](#selected-projects) · [Certifications](#microsoft-certifications)
+
+## About me
+
 I'm a software engineer interested in backend development, distributed systems, and how AI fits into everyday work.
 
 I'm especially curious about what happens when software gets something wrong. A developer debugging a failed transaction and a person reviewing an AI agent's work both need a way to retrace the steps that led to the result.
@@ -29,6 +33,12 @@ The gateway lets a person review and approve an agent's proposed actions. An aud
 Can a small, deliberately chosen change to a query image alter which images a search engine returns?
 
 VisionGuard explores this question by testing image retrieval models against adversarial attacks using Python and PyTorch.
+
+### [RLflow](https://github.com/cybulskydavid/RLflow)
+
+How do different reinforcement learning algorithms learn to control a walking robot?
+
+RLflow compares custom PyTorch implementations of PPO and SAC in the BipedalWalker-v3 environment, looking at how quickly they learn and how their performance changes during training.
 
 ## Microsoft certifications
 
