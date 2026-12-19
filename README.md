@@ -1,50 +1,94 @@
-# Hi, I'm Dawid 👋
+<p align="center">
+  <a href="https://cybulskydavid.github.io/">Website</a> &ensp;
+  <a href="#about-me">About</a> &ensp;
+  <a href="#experience">Experience</a> &ensp;
+  <a href="#selected-projects">Projects</a> &ensp;
+  <a href="#how-i-like-to-work">Work&nbsp;style</a> &ensp;
+  <a href="#where-im-headed">Goals</a> &ensp;
+  <a href="#microsoft-certifications">Certifications</a> &ensp;
+  <a href="#lets-work-together">Contact</a>
+</p>
 
-**Software Engineer | .NET, Python, Azure & Applied AI**
-
-[About me](#about-me) · [Experience](#experience) · [Projects](#selected-projects) · [Work style](#how-i-like-to-work) · [Goals](#where-im-headed) · [Certifications](#microsoft-certifications) · [LinkedIn](https://www.linkedin.com/in/dawidcybulski)
+<h1>
+  <a href="https://cybulskydavid.github.io/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.png">
+      <img src="./assets/profile-light.png" width="100%" alt="Dawid Cybulski — Software Engineer | .NET, Python, Azure &amp; Applied AI">
+    </picture>
+  </a>
+</h1>
 
 ## About me
 
-At **AXA IT Solutions**, I develop .NET applications for customer service, integrate external APIs, and resolve production incidents. In my own projects, I use Python and .NET to explore distributed systems and applied AI.
+I'm Dawid, a software engineer at AXA IT Solutions. I work on customer service applications, from building new features to investigating incidents in production. My own projects explore distributed systems and applied AI.
 
-I'm open to **backend engineering roles, consulting, and startup collaborations**. I'm especially interested in the engineering challenges of building products that can serve millions of people worldwide.
-
-Working on a tricky integration or figuring out where AI could help your team? [Tell me about it on LinkedIn](https://www.linkedin.com/in/dawidcybulski).
+I'm open to **backend engineering roles, consulting, and startup collaborations**. I'm especially interested in building products that can serve millions of people worldwide. [Get in touch](#lets-work-together).
 
 ## Experience
 
+`CURRENT / SOFTWARE ENGINEERING`
+
 ### AXA IT Solutions · Customer Service
 
-I deliver features independently and work with architects when an integration affects the wider system. I write unit tests with **xUnit** for every new feature I implement.
+I build features and integrate external APIs across applications running on .NET 8, .NET 10, and .NET Framework. I work independently and involve architects when a change affects the wider system. I write unit tests with xUnit for every new feature I implement.
 
-My work spans applications running on **.NET 8 and .NET 10** as well as older systems built on **.NET Framework**.
+I also resolve production incidents. My day-to-day tools include Elasticsearch, Dynatrace, and Azure Application Insights. On Azure, I also use App Service, App Configuration, and Key Vault.
 
-- **Frontend and database** — Angular 22 and Microsoft SQL Server
-- **Azure** — App Service, App Configuration, Key Vault, and Application Insights
-- **Search and monitoring** — Elasticsearch and Dynatrace
+`.NET` `xUnit` `Angular 22` `SQL Server` `Azure`
+
+---
+
+`PREVIOUS / DATA ENGINEERING`
 
 ### Bosch · Data warehousing
 
-I was part of an international team of five that built a data warehouse using Microsoft Fabric, .NET 6, and Azure. We ingested external data in batches and continuous streams, then used a medallion architecture to turn raw records in a data lake into curated tables in the warehouse.
+I was part of an international team of five that built a data warehouse. We ingested external data in batches and continuous streams, then used a medallion architecture to turn raw records in a data lake into curated tables in the warehouse.
+
+`Microsoft Fabric` `.NET 6` `Azure`
 
 ## Selected projects
 
+`01 / DISTRIBUTED SYSTEMS`
+
 ### [AnomalyGuard](https://github.com/cybulskydavid/AnomalyGuard)
 
-AnomalyGuard flags simulated transactions using predefined rules. If a service crashes after saving a transaction, a **transactional outbox** preserves the event for later delivery. OpenTelemetry traces show how the transaction moves between .NET and Python services.
+A .NET API saves a simulated transaction and its analysis request in a single database transaction. If the service crashes before publishing the request, the outbox keeps it available for delivery. A Python worker checks the transaction against predefined rules.
+
+![Analysis request flow from the .NET API through the transactional outbox and Dapr Pub/Sub to the Python worker](./assets/analysis.svg)
+
+`.NET` `Python` `PostgreSQL` `Dapr` `Redis Streams`
+
+---
+
+`02 / APPLIED AI`
 
 ### [Linear MCP Gateway](https://github.com/cybulskydavid/linear-mcp-gateway)
 
-The gateway lets people review and approve changes an AI agent proposes in Linear. An audit trail shows what the agent requested and which actions it actually performed.
+An AI agent proposes a Linear issue. A person reviews the exact text before the gateway can create it. The audit trail records the request, the decision, and the outcome.
+
+![An agent submits a proposal to the MCP gateway. A person must approve it before the gateway creates the Linear issue.](./assets/approval.svg)
+
+`Python` `FastAPI` `PostgreSQL` `MCP` `OpenID Connect`
+
+---
+
+`03 / COMPUTER VISION`
 
 ### [VisionGuard](https://github.com/cybulskydavid/vision-guard)
 
-VisionGuard uses Python and PyTorch to test how small, deliberate changes to a query image affect the images a retrieval model returns.
+VisionGuard tests how small, deliberate changes to a query image affect the images a retrieval model returns.
+
+`Python` `PyTorch`
+
+---
+
+`04 / REINFORCEMENT LEARNING`
 
 ### [RLflow](https://github.com/cybulskydavid/RLflow)
 
-RLflow compares two reinforcement learning algorithms, PPO and SAC, by training a simulated robot to walk in BipedalWalker-v3. The project uses custom PyTorch implementations to compare learning speed and stability.
+RLflow trains a simulated robot to walk. I compare how quickly two reinforcement learning algorithms, PPO and SAC, learn the task and how stable their performance is over time.
+
+`Python` `PyTorch` `Gymnasium` `BipedalWalker-v3`
 
 ## How I like to work
 
@@ -54,14 +98,22 @@ I value teams that use AI to test ideas and catch mistakes early, and that put a
 
 ## Where I'm headed
 
-I'm studying **system design and asynchronous programming** in .NET and Python. I'm particularly interested in what happens to memory usage, threads, and database connections as more requests arrive at once.
+**Now** · I'm studying system design and asynchronous programming in .NET and Python. I'm particularly interested in what happens to memory usage, threads, and database connections as more requests arrive at once.
 
-Next, I plan to study algorithms and data structures in depth and write about what I learn on GitHub Pages.
+**Next** · I plan to study algorithms and data structures in depth and write about what I learn [on my website](https://cybulskydavid.github.io/).
 
-Long term, I want to lead the technical direction of a product as an engineer, architect, or engineering manager. I want to make those decisions together with the team, informed by customer feedback and business goals.
+**Long term** · I want to lead the technical direction of a product as an engineer, architect, or engineering manager. I want to make those decisions together with the team, informed by customer feedback and business goals.
 
 ## Microsoft certifications
 
-- [Azure AI Cloud Developer Associate — AI-200](https://learn.microsoft.com/api/credentials/share/en-us/cybulskydavid/896A827D4668EF47?sharingId=BC952DBCB85F27C4)
-- [Azure Fundamentals — AZ-900](https://learn.microsoft.com/api/credentials/share/en-us/cybulskydavid/CD0A9E10A5A0F5EB?sharingId=BC952DBCB85F27C4)
-- [Azure Data Fundamentals — DP-900](https://learn.microsoft.com/api/credentials/share/en-us/cybulskydavid/816082D5A6CC7CA6?sharingId=BC952DBCB85F27C4)
+| Certification | Credential |
+| --- | --- |
+| Azure AI Cloud Developer Associate | [AI-200](https://learn.microsoft.com/api/credentials/share/en-us/cybulskydavid/896A827D4668EF47?sharingId=BC952DBCB85F27C4) |
+| Azure Fundamentals | [AZ-900](https://learn.microsoft.com/api/credentials/share/en-us/cybulskydavid/CD0A9E10A5A0F5EB?sharingId=BC952DBCB85F27C4) |
+| Azure Data Fundamentals | [DP-900](https://learn.microsoft.com/api/credentials/share/en-us/cybulskydavid/816082D5A6CC7CA6?sharingId=BC952DBCB85F27C4) |
+
+## Let's work together
+
+If you're hiring a backend engineer, planning an integration, or exploring how AI could help your team, I'd like to hear about the problem you're working on.
+
+[Message me on LinkedIn](https://www.linkedin.com/in/dawidcybulski) &emsp; [Visit my website](https://cybulskydavid.github.io/)

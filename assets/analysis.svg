@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="752" height="144" viewBox="0 0 752 144">
+  <title>.NET API → Outbox → Dapr Pub/Sub → Python</title>
+  <style>
+    :root { --ink: #171717; --paper: #fff }
+    @media (prefers-color-scheme: dark) { :root { --ink: #ededed; --paper: #0d1117 } }
+    text { font: 24px Arial, sans-serif; text-anchor: middle; fill: var(--ink) }
+  </style>
+  <defs>
+    <pattern id="hatch" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="4" fill="var(--paper)"/>
+      <path d="M0 4 4 0" stroke="var(--ink)" stroke-width=".9"/>
+    </pattern>
+    <path id="arrow" d="M-40 0H40m-8-6 8 6-8 6" fill="none"/>
+  </defs>
+  <g stroke="var(--ink)" fill="none" stroke-width="1.6" stroke-linejoin="round">
+    <use href="#arrow" x="188" y="52"/><use href="#arrow" x="376" y="52"/><use href="#arrow" x="564" y="52"/>
+    <g transform="translate(94 52)">
+      <g id="unit">
+        <path d="M-39 0 0 19 39 0v9L0 28-39 9Z" fill="url(#hatch)"/>
+        <path d="M-39 0 0-19 39 0 0 19Z" fill="var(--paper)"/>
+        <path d="M0 19v9m-33-21 6 3m4 2 3 1m24 8 30-15" stroke-width="2"/>
+      </g>
+      <use href="#unit" y="6"/><use href="#unit" y="-10"/><use href="#unit" y="-26"/>
+      <path d="m-14-26 14-7 14 7-14 7Z"/>
+    </g>
+    <g transform="translate(282 52)">
+      <g id="disk">
+        <path d="M-30 0v12a30 11 0 0 0 60 0V0" fill="url(#hatch)"/>
+        <ellipse rx="30" ry="11" fill="var(--paper)"/>
+      </g>
+      <use href="#disk" y="11"/><use href="#disk" y="-4"/><use href="#disk" y="-19"/>
+      <ellipse cy="-19" rx="22" ry="7"/><ellipse cy="-19" rx="8" ry="3"/>
+    </g>
+    <g transform="translate(470 52)">
+      <g id="packet">
+        <path d="M-24 0 0 12 24 0v6L0 18-24 6Z" fill="url(#hatch)"/>
+        <path d="M-24 0 0-12 24 0 0 12Z" fill="var(--paper)"/>
+        <path d="m-9-3 15 7m-9-10 15 7"/>
+      </g>
+      <use href="#packet" x="-14" y="12"/><use href="#packet" y="-4"/><use href="#packet" x="14" y="-20"/>
+    </g>
+    <g transform="translate(658 52)">
+      <path d="M-39 0 0 19 39 0v9L0 28-39 9Z" fill="url(#hatch)"/>
+      <path d="M-39 0 0-19 39 0 0 19Z M-25 0 0 12 25 0 0-12Z"/>
+      <path d="M-24-14 0-2 24-14v6L0 4-24-8Z" fill="url(#hatch)"/>
+      <path d="M-24-14 0-26 24-14 0-2Z" fill="var(--paper)"/>
+      <path d="M-30 9v9"/><path d="M-25 11.5v9"/><path d="M-20 14v9"/><path d="M-15 16.5v9"/><path d="M-10 19v9"/><path d="M-5 21.5v9"/><path d="M0 24v9"/><path d="M5 21.5v9"/><path d="M10 19v9"/><path d="M15 16.5v9"/><path d="M20 14v9"/><path d="M25 11.5v9"/><path d="M30 9v9"/>
+    </g>
+  </g>
+  <text x="94" y="123">.NET API</text>
+  <text x="282" y="123">Outbox</text>
+  <text x="470" y="123">Dapr Pub/Sub</text>
+  <text x="658" y="123">Python</text>
+</svg>
