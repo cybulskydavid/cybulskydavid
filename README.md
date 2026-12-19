@@ -1,44 +1,64 @@
 # Hi, I'm Dawid 👋
 
-[About me](#about-me) · [Goals](#where-i-want-to-grow) · [Projects](#selected-projects) · [Certifications](#microsoft-certifications)
+**Software Engineer | .NET, Python, Azure & Applied AI**
+
+[About me](#about-me) · [Experience](#experience) · [Projects](#selected-projects) · [Work style](#how-i-like-to-work) · [Goals](#where-im-headed) · [Certifications](#microsoft-certifications) · [LinkedIn](https://www.linkedin.com/in/dawidcybulski)
 
 ## About me
 
-I'm a software engineer interested in backend development, distributed systems, and how AI fits into everyday work.
+At **AXA IT Solutions**, I develop .NET applications for customer service, integrate external APIs, and resolve production incidents. In my own projects, I use Python and .NET to explore distributed systems and applied AI.
 
-I'm especially curious about what happens when software gets something wrong. A developer debugging a failed transaction and a person reviewing an AI agent's work both need a way to retrace the steps that led to the result.
+I'm open to **backend engineering roles, consulting, and startup collaborations**. I'm especially interested in the engineering challenges of building products that can serve millions of people worldwide.
 
-## Where I want to grow
+Working on a tricky integration or figuring out where AI could help your team? [Tell me about it on LinkedIn](https://www.linkedin.com/in/dawidcybulski).
 
-I want to take more responsibility for how a service behaves after it goes live. That means getting better at tracing failures across services, finding performance bottlenecks, and understanding what happens to data when only part of an operation succeeds.
+## Experience
 
-I'm also interested in where automation makes sense. My goal is to build tools that handle routine work while giving people a clear view of what will change before they approve an important action.
+### AXA IT Solutions · Customer Service
+
+I deliver features independently and work with architects when an integration affects the wider system. I write unit tests with **xUnit** for every new feature I implement.
+
+My work spans applications running on **.NET 8 and .NET 10** as well as older systems built on **.NET Framework**.
+
+- **Frontend and database** — Angular 22 and Microsoft SQL Server
+- **Azure** — App Service, App Configuration, Key Vault, and Application Insights
+- **Search and monitoring** — Elasticsearch and Dynatrace
+
+### Bosch · Data warehousing
+
+I was part of an international team of five that built a data warehouse using Microsoft Fabric, .NET 6, and Azure. We ingested external data in batches and continuous streams, then used a medallion architecture to turn raw records in a data lake into curated tables in the warehouse.
 
 ## Selected projects
 
 ### [AnomalyGuard](https://github.com/cybulskydavid/AnomalyGuard)
 
-What happens if a service saves a transaction but fails to notify the next service?
-
-AnomalyGuard processes simulated financial transactions and flags unusual activity using a set of rules. It uses a transactional outbox to keep track of events waiting to be sent. OpenTelemetry traces show how a transaction moves between .NET and Python services.
+AnomalyGuard flags simulated transactions using predefined rules. If a service crashes after saving a transaction, a **transactional outbox** preserves the event for later delivery. OpenTelemetry traces show how the transaction moves between .NET and Python services.
 
 ### [Linear MCP Gateway](https://github.com/cybulskydavid/linear-mcp-gateway)
 
-Which actions should an AI agent be allowed to take in Linear on its own?
-
-The gateway lets a person review and approve an agent's proposed actions. An audit trail makes it possible to look back at what the agent requested and what actually ran.
+The gateway lets people review and approve changes an AI agent proposes in Linear. An audit trail shows what the agent requested and which actions it actually performed.
 
 ### [VisionGuard](https://github.com/cybulskydavid/vision-guard)
 
-Can a small, deliberately chosen change to a query image alter which images a search engine returns?
-
-VisionGuard explores this question by testing image retrieval models against adversarial attacks using Python and PyTorch.
+VisionGuard uses Python and PyTorch to test how small, deliberate changes to a query image affect the images a retrieval model returns.
 
 ### [RLflow](https://github.com/cybulskydavid/RLflow)
 
-How do different reinforcement learning algorithms learn to control a walking robot?
+RLflow compares two reinforcement learning algorithms, PPO and SAC, by training a simulated robot to walk in BipedalWalker-v3. The project uses custom PyTorch implementations to compare learning speed and stability.
 
-RLflow compares custom PyTorch implementations of PPO and SAC in the BipedalWalker-v3 environment, looking at how quickly they learn and how their performance changes during training.
+## How I like to work
+
+I like small, international teams where we can talk directly to customers, test an idea quickly, and decide what to change ourselves. I'm as comfortable digging into a slow API as I am talking through the problem with the person who reported it.
+
+I value teams that use AI to test ideas and catch mistakes early, and that put as much care into internal tools as they do into customer features.
+
+## Where I'm headed
+
+I'm studying **system design and asynchronous programming** in .NET and Python. I'm particularly interested in what happens to memory usage, threads, and database connections as more requests arrive at once.
+
+Next, I plan to study algorithms and data structures in depth and write about what I learn on GitHub Pages.
+
+Long term, I want to lead the technical direction of a product as an engineer, architect, or engineering manager. I want to make those decisions together with the team, informed by customer feedback and business goals.
 
 ## Microsoft certifications
 
