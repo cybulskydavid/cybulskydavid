@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="752" height="196" viewBox="0 0 752 196" role="img" aria-labelledby="title description">
+  <title id="title">Linear MCP Gateway approval flow</title>
+  <desc id="description">An AI agent proposes an issue. The gateway waits for a person to approve the exact text before it creates the issue in Linear.</desc>
+  <style>
+    :root { color: #1f2328; --paper: #fff }
+    @media (prefers-color-scheme: dark) {
+      :root { color: #f0f3f6; --paper: #0d1117 }
+    }
+    text { font: 28px Arial, sans-serif; text-anchor: middle; fill: currentColor }
+    .note { font-size: 26px }
+  </style>
+  <defs>
+    <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse">
+      <rect width="5" height="5" fill="var(--paper)"/>
+      <path d="M0 5 5 0" stroke="currentColor" stroke-width="1.15"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 14 16" markerWidth="14" markerHeight="16" refX="12" refY="8" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M2 2 12 8 2 14" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <text class="note" x="350" y="26">Human approval</text>
+  <g stroke="currentColor" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M156 105H280" marker-end="url(#arrow)"/>
+    <path d="M420 105H570" marker-end="url(#arrow)"/>
+    <path d="M350 35V55" marker-end="url(#arrow)"/>
+    <g transform="translate(86 105)">
+      <path d="M-39-17 0-35 39-17 0 1Z"/>
+      <path d="M-39-17 0 1v39l-39-18Z"/>
+      <path d="M0 1 39-17v39L0 40Z" fill="url(#hatch)"/>
+      <path d="M0-17V-42"/>
+      <circle cy="-45" r="4" fill="var(--paper)"/>
+      <g transform="translate(-32 -4) skewY(24)">
+        <rect width="25" height="15" rx="3" fill="currentColor"/>
+        <path d="M7 5v5M18 5v5" stroke="var(--paper)" stroke-width="3"/>
+        <path d="M9 22h7"/>
+      </g>
+    </g>
+    <g transform="translate(350 105)">
+      <path d="M-49 17 4-7 49 14-4 38Z" fill="var(--paper)"/>
+      <path d="M-49 17v6l45 21 53-24v-6L-4 38Z" fill="url(#hatch)"/>
+      <path d="M-4 38v6M-13 16l24 11M-2 11l24 11" stroke-dasharray="3 4"/>
+      <path d="M-24 23-37 17v-34l53-24 13 6-53 24Z" fill="var(--paper)"/>
+      <path d="M-37-17-24-11v34l-13-6ZM20 3 7-3v-20l13-6Z" fill="url(#hatch)"/>
+      <path d="M-24 23v-34l53-24V-1l-9 4v-24L-15-5v24Z" fill="var(--paper)"/>
+      <circle cx="31" cy="7" r="17" fill="var(--paper)"/>
+      <path d="m23 7 5 5 11-11" stroke-width="3.3"/>
+    </g>
+    <g transform="translate(638 103)">
+      <rect x="-41" y="-30" width="72" height="68" rx="4" fill="url(#hatch)"/>
+      <rect x="-32" y="-39" width="73" height="68" rx="4" fill="var(--paper)"/>
+      <path d="M-32-22H41M-24-30h2m5 0h2m5 0h2" stroke-width="2.6"/>
+      <circle cx="-16" cy="-6" r="6"/>
+      <path d="M-2-6h32M-22 9h52M-22 18H9"/>
+    </g>
+  </g>
+  <text x="86" y="178">AI agent</text>
+  <text x="350" y="178">MCP gateway</text>
+  <text x="638" y="178">Linear issue</text>
+</svg>

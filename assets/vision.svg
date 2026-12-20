@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="752" height="196" viewBox="0 0 752 196" role="img" aria-labelledby="title description">
+  <title id="title">VisionGuard visual search comparison</title>
+  <desc id="description">CLIP or DINO encodes an original image and an altered copy. VisionGuard compares the ranked search results for the two embeddings.</desc>
+  <style>
+    :root { color: #1f2328; --paper: #fff }
+    @media (prefers-color-scheme: dark) {
+      :root { color: #f0f3f6; --paper: #0d1117 }
+    }
+    text { font: 28px Arial, sans-serif; text-anchor: middle; fill: currentColor }
+    .note { font-size: 26px }
+  </style>
+  <defs>
+    <pattern id="hatch" width="5" height="5" patternUnits="userSpaceOnUse">
+      <rect width="5" height="5" fill="var(--paper)"/>
+      <path d="M0 5 5 0" stroke="currentColor" stroke-width="1.15"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 14 16" markerWidth="14" markerHeight="16" refX="12" refY="8" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M2 2 12 8 2 14" stroke="currentColor" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+    <g id="photo" stroke-linejoin="round">
+      <rect width="59" height="46" rx="3" fill="var(--paper)"/>
+      <circle cx="43" cy="12" r="5"/>
+      <path d="M5 38 22 14 39 38Z" fill="url(#hatch)"/>
+      <path d="m31 27 6-7 17 18H39M15 24l7-10 7 10-7-3Z" fill="var(--paper)"/>
+    </g>
+    <g id="vector">
+      <rect width="100" height="26" rx="3" fill="var(--paper)"/>
+      <path d="M20 0v26M40 0v26M60 0v26M80 0v26"/>
+    </g>
+    <g id="result">
+      <rect width="92" height="23" rx="3" fill="var(--paper)"/>
+      <path d="M32 7H83M32 15H65"/>
+    </g>
+  </defs>
+  <text class="note" x="350" y="26">CLIP or DINO</text>
+  <g stroke="currentColor" stroke-width="2.2" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M350 35V58" marker-end="url(#arrow)"/>
+    <path d="M168 105H277" marker-end="url(#arrow)"/>
+    <path d="M423 105H565" marker-end="url(#arrow)"/>
+    <g transform="translate(30 69)">
+      <use href="#photo"/>
+      <use href="#photo" x="47" y="24"/>
+      <path d="M54 31h1m8 4h1m17-4h1m-28 15h1m41 1h1m-19-7h1m-17 1h1" stroke-width="3"/>
+    </g>
+    <g transform="translate(300 72)">
+      <use href="#vector"/>
+      <path d="M1 1h18v24H1ZM41 1h18v24H41ZM81 1h18v24H81Z" stroke="none" fill="url(#hatch)"/>
+      <path d="M24 13H36M64 13H76" stroke-width="4"/>
+      <use href="#vector" y="39"/>
+      <path d="M1 40h18v24H1ZM21 40h18v24H21ZM81 40h18v24H81Z" stroke="none" fill="url(#hatch)"/>
+      <path d="M44 52H56M64 52H76" stroke-width="4"/>
+    </g>
+    <g transform="translate(592 64)">
+      <use href="#result"/>
+      <path d="M6 17 15 5 24 17Z" fill="url(#hatch)"/>
+      <use href="#result" y="29"/>
+      <circle cx="15" cy="40.5" r="6" fill="url(#hatch)"/>
+      <use href="#result" y="58"/>
+      <path d="M9 64h12v11H9Z" fill="url(#hatch)"/>
+    </g>
+  </g>
+  <text x="86" y="178">Image pair</text>
+  <text x="350" y="178">Embeddings</text>
+  <text x="638" y="178">Ranked results</text>
+</svg>
