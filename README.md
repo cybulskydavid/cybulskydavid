@@ -33,7 +33,7 @@ I'm open to **backend engineering roles, consulting, and startup collaborations*
 
 A .NET API saves a simulated transaction and its analysis request in a single database transaction. If the service crashes before publishing the request, the outbox keeps it available for delivery. A Python worker checks the transaction against predefined rules.
 
-![Analysis request flow from the .NET API through the transactional outbox and Dapr Pub/Sub to the Python worker](./assets/analysis.svg)
+![The .NET API saves the transaction and outbox message in one database transaction. A dispatcher publishes the request through Dapr Pub/Sub to a Python worker.](./assets/analysis.svg)
 
 `.NET` `Python` `PostgreSQL` `Dapr` `Redis Streams`
 
@@ -59,6 +59,8 @@ How much can a small change to a photo alter the results of a visual search? Vis
 
 I compare CLIP and DINO on clean and deliberately altered images. I also test whether compressing the vectors that represent each image makes the rankings more sensitive to those changes. The experiments report Recall@1 and mean average precision across multiple random seeds.
 
+![CLIP or DINO encodes an original image and its altered copy. VisionGuard compares the ranked results for both queries.](./assets/vision.svg)
+
 `Python` `PyTorch` `PyTorch Lightning`
 
 ---
@@ -68,6 +70,8 @@ I compare CLIP and DINO on clean and deliberately altered images. I also test wh
 ### [RLflow](https://github.com/cybulskydavid/RLflow)
 
 RLflow trains a simulated robot to walk. I compare how quickly two reinforcement learning algorithms, PPO and SAC, learn the task and how stable their performance is over time.
+
+![A PPO or SAC agent controls four joints of a simulated walker. The simulation returns the next observation and reward to the agent.](./assets/walker.svg)
 
 `Python` `PyTorch` `Gymnasium` `BipedalWalker-v3`
 
