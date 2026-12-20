@@ -1,11 +1,10 @@
 <p align="center">
-  <a href="https://cybulskydavid.github.io/">Website</a> &ensp;
   <a href="#about-me">About</a> &ensp;
-  <a href="#experience">Experience</a> &ensp;
   <a href="#selected-projects">Projects</a> &ensp;
-  <a href="#how-i-like-to-work">Work&nbsp;style</a> &ensp;
-  <a href="#where-im-headed">Goals</a> &ensp;
+  <a href="#experience">Experience</a> &ensp;
   <a href="#microsoft-certifications">Certifications</a> &ensp;
+  <a href="#engineering-journal">Journal</a> &ensp;
+  <a href="#currently-exploring">Learning</a> &ensp;
   <a href="#lets-work-together">Contact</a>
 </p>
 
@@ -20,31 +19,11 @@
 
 ## About me
 
-I'm Dawid, a software engineer at AXA IT Solutions. I work on customer service applications, from building new features to investigating incidents in production. My own projects explore distributed systems and applied AI.
+I'm Dawid, a software engineer with **3+ years of experience** at AXA IT Solutions and Bosch Polska. At AXA, I build .NET applications for customer service teams and investigate production incidents.
 
-I'm open to **backend engineering roles, consulting, and startup collaborations**. I'm especially interested in building products that can serve millions of people worldwide. [Get in touch](#lets-work-together).
+I have a master's degree in Applied Computer Science from **Warsaw University of Technology**, with a focus on machine learning and data engineering.
 
-## Experience
-
-`CURRENT / SOFTWARE ENGINEERING`
-
-### AXA IT Solutions · Customer Service
-
-I build features and integrate external APIs across applications running on .NET 8, .NET 10, and .NET Framework. I work independently and involve architects when a change affects the wider system. I write unit tests with xUnit for every new feature I implement.
-
-I also resolve production incidents. My day-to-day tools include Elasticsearch, Dynatrace, and Azure Application Insights. On Azure, I also use App Service, App Configuration, and Key Vault.
-
-`.NET` `xUnit` `Angular 22` `SQL Server` `Azure`
-
----
-
-`PREVIOUS / DATA ENGINEERING`
-
-### Bosch · Data warehousing
-
-I was part of an international team of five that built a data warehouse. We ingested external data in batches and continuous streams, then used a medallion architecture to turn raw records in a data lake into curated tables in the warehouse.
-
-`Microsoft Fabric` `.NET 6` `Azure`
+I'm open to **backend engineering roles, consulting, and startup collaborations**. [Get in touch](#lets-work-together).
 
 ## Selected projects
 
@@ -76,9 +55,11 @@ An AI agent proposes a Linear issue. A person reviews the exact text before the 
 
 ### [VisionGuard](https://github.com/cybulskydavid/vision-guard)
 
-VisionGuard tests how small, deliberate changes to a query image affect the images a retrieval model returns.
+How much can a small change to a photo alter the results of a visual search? VisionGuard extends my master's research into that question.
 
-`Python` `PyTorch`
+I compare CLIP and DINO on clean and deliberately altered images. I also test whether compressing the vectors that represent each image makes the rankings more sensitive to those changes. The experiments report Recall@1 and mean average precision across multiple random seeds.
+
+`Python` `PyTorch` `PyTorch Lightning`
 
 ---
 
@@ -90,19 +71,33 @@ RLflow trains a simulated robot to walk. I compare how quickly two reinforcement
 
 `Python` `PyTorch` `Gymnasium` `BipedalWalker-v3`
 
-## How I like to work
+## Engineering focus
 
-I like small, international teams where we can talk directly to customers, test an idea quickly, and decide what to change ourselves. I'm as comfortable digging into a slow API as I am talking through the problem with the person who reported it.
+- **Backend and cloud** · C#, .NET, ASP.NET Core, SQL Server, PostgreSQL, Azure
+- **Distributed systems** · Asynchronous messaging, transactional outbox, Dapr, OpenTelemetry
+- **Applied AI** · Agent tools, MCP, human approval workflows, image retrieval with PyTorch
 
-I value teams that use AI to test ideas and catch mistakes early, and that put as much care into internal tools as they do into customer features.
+## Experience
 
-## Where I'm headed
+`CURRENT / SOFTWARE ENGINEERING`
 
-**Now** · I'm studying system design and asynchronous programming in .NET and Python. I'm particularly interested in what happens to memory usage, threads, and database connections as more requests arrive at once.
+### AXA IT Solutions · Customer Service
 
-**Next** · I plan to study algorithms and data structures in depth and write about what I learn [on my website](https://cybulskydavid.github.io/).
+I build features and integrate external APIs across applications running on .NET 8, .NET 10, and .NET Framework. I work independently and involve architects when a change affects the wider system. I write unit tests with xUnit for every new feature I implement.
 
-**Long term** · I want to lead the technical direction of a product as an engineer, architect, or engineering manager. I want to make those decisions together with the team, informed by customer feedback and business goals.
+I use Elasticsearch, Dynatrace, and Azure Application Insights to investigate incidents. I also work with Azure App Service, App Configuration, and Key Vault.
+
+`.NET` `xUnit` `Angular 22` `SQL Server` `Azure`
+
+---
+
+`PREVIOUS / DATA ENGINEERING`
+
+### Bosch · Data warehousing
+
+I was part of an international team of five that built a data warehouse. We ingested external data in batches and continuous streams, then used a medallion architecture to turn raw records in a data lake into curated tables in the warehouse.
+
+`Microsoft Fabric` `.NET 6` `Azure`
 
 ## Microsoft certifications
 
@@ -112,7 +107,24 @@ I value teams that use AI to test ideas and catch mistakes early, and that put a
 | Azure Fundamentals | [AZ-900](https://learn.microsoft.com/api/credentials/share/en-us/cybulskydavid/CD0A9E10A5A0F5EB?sharingId=BC952DBCB85F27C4) |
 | Azure Data Fundamentals | [DP-900](https://learn.microsoft.com/api/credentials/share/en-us/cybulskydavid/816082D5A6CC7CA6?sharingId=BC952DBCB85F27C4) |
 
+## Engineering Journal
+
+[Engineering Journal](https://cybulskydavid.github.io/) is where I share my projects and the engineering decisions behind them. I'm preparing a series on how language models work, how they request actions through function calls, and how MCP connects them to external tools.
+
+## Currently exploring
+
+- How concurrent requests affect memory, threads, and database connections in .NET and Python
+- How distributed systems recover when a service fails halfway through an operation
+- How to give AI agents useful tools while keeping people in control of changes
+
+### Currently reading
+
+- **Technical** · *Designing Data-Intensive Applications* by Martin Kleppmann
+- **Business** · *The Lean Startup* by Eric Ries
+
 ## Let's work together
+
+I like working in small, international teams where I can talk directly to customers and test ideas quickly. I'm as comfortable digging into a slow API as I am talking through the problem with the person who reported it.
 
 If you're hiring a backend engineer, planning an integration, or exploring how AI could help your team, I'd like to hear about the problem you're working on.
 
